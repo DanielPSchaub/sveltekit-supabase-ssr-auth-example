@@ -1,4 +1,4 @@
-# sveltekit-supabase-ssr-auth-example
+# SvelteKit2_Supabase_SSR-Auth-Example
 If you're using svelte5/sveltekit with Supabase Auth, you'll quickly find that their documentation and examples are incorrect.
 
 Like [Build a User Management App with Svelte](https://supabase.com/docs/guides/getting-started/tutorials/with-svelte?queryGroups=database-method&database-method=dashboard), for example. Completely wrong if you try to follow those offical docs.
